@@ -1,0 +1,127 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denis é fraquinho no Valorant?</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #87CEEB, #BFEFFF);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        text-align: center;
+    }
+
+    h1 {
+        color: #003366;
+        font-size: 3rem;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        animation: pulsar 1.5s infinite;
+    }
+
+    @keyframes pulsar {
+        50% { transform: scale(1.05); }
+    }
+
+    button {
+        padding: 15px 35px;
+        font-size: 1.2rem;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin: 10px;
+        transition: transform 0.2s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+    }
+
+    #sim {
+        background: #4CAF50;
+        color: white;
+    }
+
+    #nao {
+        background: #f44336;
+        color: white;
+        position: absolute;
+    }
+
+    #mensagem {
+        color: #003366;
+        font-size: 3rem;
+        font-weight: bold;
+        animation: aparecer 1s ease-in-out;
+    }
+
+    @keyframes aparecer {
+        from {
+            opacity: 0;
+            transform: scale(0.5);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container" id="conteudo">
+    <h1>Denis é fraquinho no Valorant? 🎮</h1>
+
+    <button id="sim">Sim</button>
+    <button id="nao">Não</button>
+</div>
+
+<script>
+const btnNao = document.getElementById("nao");
+
+function moverBotao() {
+    const largura = window.innerWidth - btnNao.offsetWidth - 20;
+    const altura = window.innerHeight - btnNao.offsetHeight - 20;
+
+    const x = Math.random() * largura;
+    const y = Math.random() * altura;
+
+    btnNao.style.left = x + "px";
+    btnNao.style.top = y + "px";
+}
+
+btnNao.addEventListener("mouseover", moverBotao);
+btnNao.addEventListener("click", moverBotao);
+
+document.getElementById("sim").addEventListener("click", () => {
+    document.body.innerHTML = `
+        <div style="
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            font-family:Arial,sans-serif;
+            background:linear-gradient(135deg,#87CEEB,#BFEFFF);
+        ">
+            <div id="mensagem">
+                Eu sabiaaa! kkkk 😂
+            </div>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>
+```
